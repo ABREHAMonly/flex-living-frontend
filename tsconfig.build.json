@@ -1,0 +1,9 @@
+/* tsconfig.build.json */
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noEmit": true
+  }
+}
